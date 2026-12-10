@@ -1,0 +1,18 @@
+node_modules/
+.DS_Store
+
+# Hand tracking from Ilya Savkin's V8 engine app (Volvex AI). Personal use licence, not ours to share.
+# Get the app from Ilya and copy these in (see README).
+hands/
+src/hands.js
+src/smooth.js
+LICENSE-volvex-hands.txt
+
+# Third party logos and product photos (trademarks), cards fall back to plain names
+img/logos/
+img/parts/hand_brainco.png
+img/parts/hand_inspire.png
+
+# local recording setup
+obs/
+start.command

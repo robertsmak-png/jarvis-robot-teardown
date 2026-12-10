@@ -1,0 +1,13 @@
+{
+  "name": "robot-hands",
+  "version": "0.1.0",
+  "description": "Unitree G1 over your webcam, taken apart with bare hands. Hand tracking from Ilya Savkin's V8 engine app (not included).",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "license": "MIT"
+}
